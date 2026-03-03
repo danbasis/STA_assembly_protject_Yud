@@ -1,0 +1,10 @@
+
+ Start  Stop   Length Name               Class
+
+ 00000H 010E7H 010E8H _TEXT              CODE
+ 010F0H 02A3EH 0194FH _DATA              DATA
+ 02A40H 02B3FH 00100H STACK              STACK
+ 02B40H 1253FH 0FA00H BUFFER1            
+
+Program entry point at 0000:0000
+
